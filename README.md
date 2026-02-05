@@ -5,7 +5,7 @@
   </a>
 
   <p align="center">
-    <em>"Unindo artes e tecnologia para criar experiências que conectam, encantam e resolvem"</em>
+    <em>"Combining art and technology to create experiences that connect, delight, and solve problems."</em>
   </p>
 
   <p>
